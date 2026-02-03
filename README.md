@@ -1,0 +1,1 @@
+Diese Webseite dient als Testumgebung für meinen selbst entwickelten KI-Chatbot. Der Zweck besteht darin zu prüfen, ob der Chatbot die Inhalte der Webseite als Wissensquelle nutzen, verstehen und passende Antworten generieren kann. Zusätzlich werden weitere Funktionen und Verhaltensweisen des Chatbots getestet.
